@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Source contains staff names, ticket IDs, and order IDs; keep it out of public Git remotes.
+Customer_support_data.csv
+outputs/flipkart_low_csat_model.joblib

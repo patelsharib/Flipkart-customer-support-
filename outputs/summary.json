@@ -1,0 +1,39 @@
+{
+  "source_rows": 85907,
+  "analysis_rows": 85907,
+  "columns": 20,
+  "duplicate_rows": 0,
+  "overall_missing_cells": 435995,
+  "issue_date_min": "2023-07-28 20:42:00",
+  "issue_date_max": "2023-08-31 23:58:00",
+  "survey_date_min": "2023-08-01",
+  "survey_date_max": "2023-08-31",
+  "low_csat_count": 15071,
+  "low_csat_rate": 0.1754338994494046,
+  "train_count": 56291,
+  "validation_count": 8911,
+  "test_count": 20705,
+  "train_window": [
+    "2023-08-01",
+    "2023-08-21"
+  ],
+  "validation_window": [
+    "2023-08-22",
+    "2023-08-24"
+  ],
+  "test_window": [
+    "2023-08-25",
+    "2023-08-31"
+  ],
+  "selected_model": "Balanced logistic regression",
+  "validation_threshold_f2": 0.31499999999999995,
+  "test_average_precision": 0.22934589005817746,
+  "test_roc_auc": 0.6269867132706064,
+  "test_precision_at_threshold": 0.1670916199218086,
+  "test_recall_at_threshold": 0.9341146658219829,
+  "test_f2_at_threshold": 0.4870033358655085,
+  "response_timestamp_negative_rows": 3128,
+  "order_age_missing_or_invalid_share": 0.8002956685718277,
+  "remarks_missing_share": 0.6654288940365745,
+  "item_price_missing_share": 0.7997136438241355
+}
